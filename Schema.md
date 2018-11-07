@@ -19,7 +19,7 @@
 | `server_name`| string    | not null, indexed |
 | `created_at` | datetime  | not null |
 | `updated_at` | datetime  | not null |
-* admin_id references the users table
+* `admin_id` references the users table
 
 ## Members of Servers
 | Column Name | Data Type | Details  |
