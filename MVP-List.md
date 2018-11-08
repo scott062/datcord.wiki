@@ -1,5 +1,6 @@
 # MVP List
 1. Hosting on Heroku (11/14/18, 2 days)
+
 2. New Account Creation, Login, and Guest/Demo Login (11/16/18, 2 days)
 * Users can join, sign in, and sign out
 * Users can use a demo login temporarily to try the site
@@ -14,4 +15,5 @@
 * Voice chat capabilities for users within voice channels
 6. Direct Messaging via Private Servers(11/25/18, 2 days)
 * Users can private message other users in "direct message" servers
+
 7. Production README(11/26/18, 0.5 days)
