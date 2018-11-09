@@ -17,9 +17,12 @@
 | `id`         | integer   | not null, primary key |
 | `admin_id`   | integer   | not null, indexed, foreign key |
 | `server_name`| string    | not null, indexed |
+| `server_type | string    | not null |
 | `created_at` | datetime  | not null |
 | `updated_at` | datetime  | not null |
 * `admin_id` references the users table
+* `server_type` refers to either private or public
+* A public server functions as a normal server, while a private server is exclusively used for private chats between pre-defined users.
 
 ## Members of Servers
 | Column Name | Data Type | Details  |
@@ -44,7 +47,7 @@
 * `server_id` references the servers table
 * `channel_type` refers to either voice or text
 
-## Comments / Posts
+## Message / Posts
 | Column Name | Data Type | Details |
 | ----------- | --------- | --------|
 | `id`        | integer   | not null, primary key |
@@ -56,25 +59,3 @@
 | `updated_at`| datetime  | not null |
 * `author_id` references the users table
 * `channel_id` references the channels table
-
-## Private Chat
-| Column Name | Data Type | Details |
-| ----------- | --------- | --------|
-| `id`        | integer   | not null, primary key |
-| `user_id`   | integer   | not null, indexed, foreign key |
-| `created_at`| datetime  | not null |
-| `updated_at`| datetime  | not null |
-* `user_id` references users table as the 1+ users in a private chat
-
-## Messages
-| Column Name      | Data Type | Details |
-| -----------      | --------- | --------|
-| `id`             | integer   | not null, primary key |
-| `body`           | string    | not null, indexed |
-| `link`           | string    | optional |
-| `author_id`      | integer   | not null, indexed, foreign key |
-| `private_chat_id`| integer   | not null, indexed, foreign key |
-| `created_at`     | datetime  | not null |
-| `updated_at`     | datetime  | not null |
-* `author_id` references the users table
-* `private_chat_id` references the private chat table
