@@ -24,7 +24,7 @@
 * `server_type` refers to either private or public
 * A public server functions as a normal server, while a private server is exclusively used for private chats between pre-defined users.
 
-## Members of Servers
+## Members
 | Column Name | Data Type | Details  |
 | ----------- | --------- | -------- |
 | `user_id`   | integer   | not null, indexed, foreign key |
