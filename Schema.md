@@ -8,7 +8,7 @@
 | `email`          | string    | not null, indexed, unique |
 | `password_digest`| string    | not null |
 | `session_token`  | string    | not null, indexed, unique |
-| `avatar`         | image???? | not null |
+| `avatar_url`     | string    | not null |
 | `created_at`     | datetime  | not null |
 | `updated_at`     | datetime  | not null |
 
@@ -17,8 +17,8 @@
 | -----------  | --------- | --------|
 | `id`         | integer   | not null, primary key |
 | `admin_id`   | integer   | not null, indexed, foreign key |
-| `server_name`| string    | not null, indexed |
-| `avatar`     | image???  | not null |
+| `name`       | string    | not null, indexed |
+| `avatar_url` | string    | not null |
 | `type`       | string    | not null |
 | `created_at` | datetime  | not null |
 | `updated_at` | datetime  | not null |
