@@ -8,6 +8,7 @@
 | `email`          | string    | not null, indexed, unique |
 | `password_digest`| string    | not null |
 | `session_token`  | string    | not null, indexed, unique |
+| `avatar`         | image???? | not null |
 | `created_at`     | datetime  | not null |
 | `updated_at`     | datetime  | not null |
 
@@ -17,11 +18,12 @@
 | `id`         | integer   | not null, primary key |
 | `admin_id`   | integer   | not null, indexed, foreign key |
 | `server_name`| string    | not null, indexed |
-| `server_type`| string    | not null |
+| `avatar`     | image???  | not null |
+| `type`       | string    | not null |
 | `created_at` | datetime  | not null |
 | `updated_at` | datetime  | not null |
 * `admin_id` references the users table
-* `server_type` refers to either private or public
+* `type` refers to either private or public
 * A public server functions as a normal server, while a private server is exclusively used for private chats between pre-defined users.
 
 ## Members
@@ -39,13 +41,13 @@
 | Column Name   | Data Type | Details |
 | -----------   | --------- | --------|
 | `id`          | integer   | not null, primary key |
-| `channel_name`| string    | not null, indexed |
+| `name`        | string    | not null, indexed |
 | `server_id`   | integer   | not null, indexed, foreign key |
-| `channel_type`| `string`  | not null |
+| `type`        | `string`  | not null |
 | `created_at`  | datetime  | not null |
 | `updated_at`  | datetime  | not null |
 * `server_id` references the servers table
-* `channel_type` refers to either voice or text
+* `type` refers to either voice or text
 
 ## Message / Posts
 | Column Name | Data Type | Details |
