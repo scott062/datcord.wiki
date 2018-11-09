@@ -17,7 +17,7 @@
 | `id`         | integer   | not null, primary key |
 | `admin_id`   | integer   | not null, indexed, foreign key |
 | `server_name`| string    | not null, indexed |
-| `server_type | string    | not null |
+| `server_type`| string    | not null |
 | `created_at` | datetime  | not null |
 | `updated_at` | datetime  | not null |
 * `admin_id` references the users table
