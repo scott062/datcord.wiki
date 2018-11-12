@@ -15,5 +15,7 @@
   * `SessionForm`
 * `/servers/new`
   * `ServerForm`
-* `/comments/new`
-  * `CommentForm`
+* `/channels/new`
+  * `ChannelForm`
+* `/message/new`
+  * `MessageForm`
