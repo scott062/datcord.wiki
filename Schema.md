@@ -49,7 +49,7 @@
 * `server_id` references the servers table
 * `type` refers to either voice or text
 
-## Message
+## Messages
 | Column Name | Data Type | Details |
 | ----------- | --------- | --------|
 | `id`        | integer   | not null, primary key |
