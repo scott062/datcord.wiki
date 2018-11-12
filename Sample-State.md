@@ -46,8 +46,61 @@
       },
     },
     channels: {
-      
-    }
+      1: {
+        id: 1,
+        name: accounting,
+        message_ids: [1, 2, 3],
+      },
+      2: {
+        id: 2,
+        name: sales,
+        message_ids: [3, 4, 5],
+      },
+      3: {
+        id: 3,
+        name: warehouse,
+        message_ids: [6, 7, 8],
+      },
+    },
+    message: {
+      1: {
+        id: 1,
+        body: "I want people to be afraid of how much they love me.",
+        link: "google.com",
+        user_id: 1,
+
+      },
+      2: {
+        id: 2,
+        body: "Bears, beets, battlestar galactica!",
+        link: "youtube.com",
+        user_id: 3,
+      },
+      3: {
+        id: 3,
+        body: "I understand nothing",
+        link: "facebook.com",
+        user_id: 2,
+      },
+      4: {
+        id: 4,
+        body: "Sorry I annoyed you with my friendship!",
+        link: "yahoo.com",
+        user_id: 3,
+      },
+      5: {
+        id: 5,
+        body: "I don't care what they say about me, I just want to eat!",
+        link: "yelp.com",
+        user_id: 2,
+      },
+      6: {
+        id: 6,
+        body: "That's what she said!",
+        link: "airbnb.com",
+        user_id: 1,
+      },
+    },
   },
   ui: {
     loading: true/false,
