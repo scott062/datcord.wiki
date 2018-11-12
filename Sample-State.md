@@ -62,7 +62,7 @@
         message_ids: [6, 7, 8],
       },
     },
-    message: {
+    messages: {
       1: {
         id: 1,
         body: "I want people to be afraid of how much they love me.",
