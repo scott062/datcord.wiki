@@ -34,4 +34,5 @@
 ## Considerations
 * Should these routes have more user info, since everything is done relative to the user's access?
 * How much of CRUD is reasonable for users, servers, channels, and messages?
-* How to distinguish between members of a particular channel vs members of the server? 
+* How to distinguish between members of a particular channel vs members of the server?
+* Am I referencing the correct components at the appropriate routes?  
