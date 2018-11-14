@@ -62,5 +62,6 @@
 * `author_id` references the users table
 * `channel_id` references the channels table
 
+## Considerations
 * Consider a polymorphic association and making channel_id into channelable
 * How to implement private chat with existing structures? Or create new structures?
