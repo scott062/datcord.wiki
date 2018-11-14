@@ -14,15 +14,15 @@
 * `DELETE /api/session` - log out
 
 ### `servers`
-* `GET /api/servers` - 
-* `GET /api/servers/:id` -
-* `POST /api/servers` -
+* `GET /api/servers` - retrieve all servers
+* `GET /api/servers/:id` - retrieve a particular server
+* `POST /api/servers` - create server
 
 ### `channels`
-* `GET /api/channels` - 
-* `POST /api/channels` -
-* `DELETE /api/channels/:id` -
+* `GET /api/channels` - retrieve all channels
+* `POST /api/channels` - create channel
+* `DELETE /api/channels/:id` - delete channel
 
-### `comments`
-* `POST /api/comments` -
-* `DELETE /api/comments/:id` -
+### `messages`
+* `POST /api/messages` - create a message
+* `DELETE /api/messages/:id` - delete a message
