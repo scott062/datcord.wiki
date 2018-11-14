@@ -17,13 +17,13 @@
 | -----------  | --------- | --------|
 | `id`         | integer   | not null, primary key |
 | `admin_id`   | integer   | not null, indexed, foreign key |
-| `name`       | string    | not null, indexed |
+| `server_name`| string    | not null, indexed |
 | `avatar_url` | string    | not null |
-| `type`       | string    | not null |
+| `private`    | boolean   | not null |
 | `created_at` | datetime  | not null |
 | `updated_at` | datetime  | not null |
 * `admin_id` references the users table
-* `type` refers to either private or public
+* `private` refers to the server being private or public indicated by a true or false value
 * A public server functions as a normal server, while a private server is exclusively used for private chats between pre-defined users.
 
 ## Members
@@ -33,7 +33,7 @@
 | `server_id` | integer   | not null, indexed, foreign key |
 | `created_at`| datetime  | not null |
 | `updated_at`| datetime  | not null |
-* This table functions as a join table of all the users' servers
+* This table functions as a joins table of all the users' servers
 * `user_id` references the users table 
 * `server_id` references the servers table
 
@@ -41,13 +41,13 @@
 | Column Name   | Data Type | Details |
 | -----------   | --------- | --------|
 | `id`          | integer   | not null, primary key |
-| `name`        | string    | not null, indexed |
+| `channel_name`| string    | not null, indexed |
 | `server_id`   | integer   | not null, indexed, foreign key |
-| `type`        | `string`  | not null |
+| `channel_type`| `string`  | not null |
 | `created_at`  | datetime  | not null |
 | `updated_at`  | datetime  | not null |
 * `server_id` references the servers table
-* `type` refers to either voice or text
+* `channel_type` refers to either voice or text
 
 ## Messages
 | Column Name | Data Type | Details |
@@ -61,3 +61,6 @@
 | `updated_at`| datetime  | not null |
 * `author_id` references the users table
 * `channel_id` references the channels table
+
+* Consider a polymorphic association and making channel_id into channelable
+* How to implement private chat with existing structures? Or create new structures?
