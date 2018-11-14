@@ -26,3 +26,6 @@
 ### `messages`
 * `POST /api/messages` - create a message
 * `DELETE /api/messages/:id` - delete a message
+
+## Considerations
+* How do I correctly nest information in these routes so I narrow my db visit?
