@@ -19,4 +19,4 @@
 7. Production README(11/26/18, 0.5 days)
 
 ## Considerations
-* Is hosting on heroku finished completed? Or is it meant for the finished product?
+* Is hosting on heroku considered completed? Or is it meant for the finished product?
